@@ -1,0 +1,103 @@
+Privacy Policy for INNOV AGV
+
+Last Updated: November 2026
+Effective Date: November 2026
+
+1. App Information
+
+App Name: INNOV AGV
+Developer: INNOV Technologies Company Ltd
+Support Email: microidea@163.com
+
+2. Data Collection and Use
+
+INNOV AGV (hereinafter "the App") is a remote monitoring and dispatch tool for INNOV automated guided vehicles (AGV). It connects over your local network to an AGV vehicle controller, shows live vehicle status and task queues, sends dispatch commands, raises local alerts, and accepts both spoken questions and spoken dispatch instructions about the vehicle. This policy explains how we handle your information.
+
+2.1 Information We Collect
+
+The App is designed to minimize data collection. All processing happens locally on your device and on the vehicle controller you configure; we operate no user accounts and no cloud servers.
+
+Controller Connection Data (processed locally, never uploaded to us):
+- The controller address (IP and port) you enter, and your recent address history
+- Live vehicle telemetry read from your controller over the local network (e.g., position, current station, battery level, task state, queue, fault messages)
+- The commands you issue (dispatch, pause, resume, cancel, return to charging, acknowledge events)
+
+Local App Data:
+- Controller address history and app settings (e.g., background alert preference)
+- A cached copy of the last vehicle status, so the App can show something meaningful when the network drops
+
+Voice Data:
+- Speech is captured only while you hold the in-app voice button. Audio is converted to text by the speech recognition service of your operating system (iOS Speech / Android speech recognition); the resulting text is sent only to your own vehicle controller and stored neither by us nor by the App.
+- If your words describe an instruction (for example "go to A2, then back to standby"), the App asks your controller to turn them into a dispatch plan and shows that plan on screen. Nothing is executed until you tap confirm, because speech recognition can mishear station names and a wrong dispatch would move a real vehicle.
+
+Photos Displayed in the App:
+- Photos shown in the App are hosted by the vehicle controller you configured. The App downloads and displays them; we do not host, receive or retain them.
+
+2.2 Information We Do NOT Collect
+
+- Personal accounts, usernames, or passwords (the App has no login)
+- Any data uploaded to servers operated by us
+- Contacts, photo library, SMS, call logs, or other personal data on your device
+- Precise or coarse location services data
+- Payment or financial information
+- Advertising identifiers or third-party analytics data
+
+3. Purpose of Data Use
+
+The information handled by the App is used solely for the following purposes:
+- Core Functionality: Connecting to your AGV controller, displaying live vehicle status and queue, and delivering the commands you issue
+- Local Alerts: Raising local notifications and haptics when a vehicle arrives, faults, or returns to charge
+- Local Records: Keeping your controller address history and a cached last-known status on your device
+- Voice Queries: Converting your spoken question to text and reading the controller's answer aloud
+- Voice Commands: Turning a spoken instruction into a dispatch plan that is displayed for your confirmation, and only submitting it to the controller after you confirm
+
+4. Data Storage and Protection
+
+4.1 Data Storage
+- Vehicle telemetry, commands and photos are exchanged directly with your controller over your local network. Nothing is relayed through any server operated by us.
+- Controller address history, app settings and the cached last status are stored in the app sandbox on your device and are removed when the App is uninstalled.
+
+4.2 Data Security
+- Communication with the controller stays inside your local network. We recommend operating the controller only on a trusted, isolated shop-floor network.
+- The App transmits no personal data to us. There is no account system, no telemetry and no crash-reporting SDK.
+- Local data is stored in the app sandbox and is removed when the App is uninstalled.
+
+5. Data Sharing and Disclosure
+
+We commit to:
+- Not collecting or uploading your personal data in the first place
+- Not selling, trading, or transferring your data to any third parties
+- Not sharing data with advertising or analytics platforms
+- Disclosing information only when required by law
+
+6. Permission Usage Explanation
+
+Local Network Permission (iOS): Required to reach the AGV controller on your local network. The App talks only to the address you enter.
+Microphone Permission: Used only while you hold the voice button, to capture a spoken question or instruction.
+Speech Recognition Permission: Used to convert that recording into text. Recognition is performed by your operating system's service; whether it runs on-device depends on your system settings and language pack.
+Notification Permission: Used to post local arrival, fault and low-battery alerts. No push server is involved.
+Local Storage Permission: Used to save your controller address history, settings and the cached last status.
+Install Unknown Apps (Android only): Used only when you choose to download and install an app update from your own controller.
+
+7. Your Rights
+
+- Right to Access: View the current controller address, cached status and app settings directly within the App.
+- Right to Deletion: You can clear the address history and cached status in the App at any time, and uninstalling the App permanently removes all local data.
+- Right to Control: Revoke the local network, microphone, speech recognition or notification permissions at any time in your device's system settings. Revoking the local network permission stops all communication with the controller.
+
+8. Children's Privacy
+
+Our App is not directed at children under the age of 13 (or the minimum age in your jurisdiction), and we do not knowingly collect personal information from children.
+
+9. Policy Updates
+
+We may update this Privacy Policy from time to time. When we do, we will update the "Last Updated" date.
+
+10. Contact Us
+
+If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:
+
+Email: microidea@163.com
+Response Time: We will respond to your inquiry within 3 business days
+
+© 2026 INNOV Technologies Company Ltd All rights reserved.
